@@ -1,7 +1,7 @@
 // يخلي الموقع يفتح حتى لو النت ضعيف أو مقطوع
-const V = 'ahmed-v1';
-const CORE = ['./', './assets/tw.css', './assets/icon-192.png', './assets/icon-512.png', './assets/manifest.webmanifest'];
-const CDN = /(^|\.)(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com|i\.ibb\.co)$/;
+const V = 'ahmed-v2';
+const CORE = ['./', './assets/tw.css', './assets/icon-192.png', './assets/icon-512.png', './assets/manifest.webmanifest', './assets/img/logo.webp'];
+const CDN = /(^|\.)(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
@@ -15,8 +15,9 @@ self.addEventListener('fetch', e => {
   const u = new URL(r.url);
   if (r.headers.has('range') || u.pathname.endsWith('.mp4') || u.pathname.endsWith('.pdf')) return;
   if (r.mode === 'navigate') {
-    e.respondWith(fetch(r).then(res => { const cp = res.clone(); caches.open(V).then(c => c.put('./', cp)); return res; })
-      .catch(() => caches.match('./')));
+    const key = u.origin + u.pathname;
+    e.respondWith(fetch(r).then(res => { if (res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(key, cp)); } return res; })
+      .catch(async () => (await caches.match(key)) || caches.match('./')));
     return;
   }
   if (u.origin !== location.origin && !CDN.test(u.hostname)) return;
