@@ -39,11 +39,28 @@
     @media (prefers-reduced-motion: reduce) { #intro *, #intro, #intro-bg2 { animation-duration: .01s !important; animation-delay: 0s !important; transition-duration: .3s !important; } }
   </style>
   <title>أحمد | مصمم ومبدع بصري</title>
+  <meta name="description" content="أحمد، مصمم جرافيك ومبدع بصري: هويات بصرية وشعارات وفيديوهات موشن جرافيك. شوف أعمالي وتواصل معي عبر واتساب."/>
+  <link rel="canonical" href="https://ahmed-ax.github.io/AHMED/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="أحمد | مصمم ومبدع بصري"/>
+  <meta property="og:locale" content="ar_SA"/>
+  <meta property="og:title" content="أحمد | مصمم ومبدع بصري"/>
+  <meta property="og:description" content="أحمد، مصمم جرافيك ومبدع بصري: هويات بصرية وشعارات وفيديوهات موشن جرافيك. شوف أعمالي وتواصل معي عبر واتساب."/>
+  <meta property="og:url" content="https://ahmed-ax.github.io/AHMED/"/>
+  <meta property="og:image" content="https://ahmed-ax.github.io/AHMED/assets/og-image.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="شعار أحمد: مصمم ومبدع بصري"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:creator" content="@ax_9a9"/>
+  <meta name="twitter:title" content="أحمد | مصمم ومبدع بصري"/>
+  <meta name="twitter:description" content="أحمد، مصمم جرافيك ومبدع بصري: هويات بصرية وشعارات وفيديوهات موشن جرافيك. شوف أعمالي وتواصل معي عبر واتساب."/>
+  <meta name="twitter:image" content="https://ahmed-ax.github.io/AHMED/assets/og-image.jpg"/>
+  <link rel="manifest" href="assets/manifest.webmanifest"/>
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png"/>
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"أحمد","jobTitle":"مصمم جرافيك ومبدع بصري","url":"https://ahmed-ax.github.io/AHMED/","image":"https://ahmed-ax.github.io/AHMED/assets/icon-512.png","sameAs":["https://x.com/ax_9a9"]}</script>
 
-  <!-- ===================================================
-       مكتبة Tailwind CSS عبر CDN
-       =================================================== -->
-  <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- ===================================================
        مكتبات الأيقونات والتحريكات
@@ -53,68 +70,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 
-  <!-- ===================================================
-       إعداد Tailwind Config
-       =================================================== -->
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            olive: {
-              DEFAULT: '#16625a',
-              light:   '#1d7d73',
-              dark:    '#0f4540',
-              pale:    '#e8f4f3',
-              muted:   '#c2dedd',
-            }
-          },
-          fontFamily: {
-            cairo: ['Cairo', 'sans-serif'],
-          },
-          animation: {
-            'float': 'float 6s ease-in-out infinite',
-            'sway': 'sway 8s ease-in-out infinite',
-            'pulse-soft': 'pulse-soft 3s ease-in-out infinite',
-            'spin-slow': 'spin-slow 12s linear infinite',
-            'glow': 'glow 2s ease-in-out infinite',
-            'marquee-right': 'marquee-right 40s linear infinite',
-            'marquee-left': 'marquee-left 40s linear infinite',
-          },
-          keyframes: {
-            float: {
-              '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
-              '50%': { transform: 'translateY(-20px) rotate(2deg)' },
-            },
-            sway: {
-              '0%, 100%': { transform: 'translateX(0) rotate(0deg)' },
-              '50%': { transform: 'translateX(15px) rotate(-2deg)' },
-            },
-            'pulse-soft': {
-              '0%, 100%': { opacity: 1, transform: 'scale(1)' },
-              '50%': { opacity: 0.8, transform: 'scale(1.05)' },
-            },
-            'spin-slow': {
-              'from': { transform: 'rotate(0deg)' },
-              'to': { transform: 'rotate(360deg)' },
-            },
-            glow: {
-              '0%, 100%': { filter: 'drop-shadow(0 0 5px rgba(22, 98, 90, 0.4))' },
-              '50%': { filter: 'drop-shadow(0 0 20px rgba(22, 98, 90, 0.8))' },
-            },
-            'marquee-right': {
-              '0%': { transform: 'translateX(0)' },
-              '100%': { transform: 'translateX(100%)' },
-            },
-            'marquee-left': {
-              '0%': { transform: 'translateX(0)' },
-              '100%': { transform: 'translateX(-100%)' },
-            }
-          }
-        }
-      }
-    }
-  </script>
 
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap');
@@ -338,7 +293,65 @@
       #hero .hero-art > .absolute.bg-white i { font-size: 1.1rem; }
     }
     @media (min-width: 768px) { .pf-hint { display: none; } }
+
+    /* ===== البحث في الفيديوهات ===== */
+    .v-search { position: relative; max-width: 560px; margin: 0 auto 1.25rem; }
+    .v-search i { position: absolute; right: 1.15rem; top: 50%; transform: translateY(-50%); color: #c2dedd; pointer-events: none; }
+    .v-search input { width: 100%; font: 600 1rem 'Cairo', sans-serif; color: #fff; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 9999px; padding: .85rem 3rem .85rem 5.5rem; outline: none; transition: border-color .2s, background .2s; -webkit-appearance: none; appearance: none; }
+    .v-search input::placeholder { color: rgba(255,255,255,.5); }
+    .v-search input:focus { border-color: #c2dedd; background: rgba(255,255,255,.12); }
+    .v-search input::-webkit-search-cancel-button { filter: invert(1); cursor: pointer; }
+    #v-search-n { position: absolute; left: 1.15rem; top: 50%; transform: translateY(-50%); font-size: .8rem; font-weight: 700; color: #c2dedd; }
+    .v-empty { text-align: center; color: rgba(255,255,255,.7); margin: 1rem 0 2rem; }
+    .v-sec.v-none { display: none; }
+    .v-item.v-hit .vcard { box-shadow: 0 0 0 3px #c2dedd; }
+
+    /* ===== أزرار المشاركة ===== */
+    .v-share { margin-top: .6rem; display: inline-flex; align-items: center; gap: .45rem; font: 700 .85rem 'Cairo', sans-serif; color: #c2dedd; background: none; border: 0; padding: .35rem .2rem; cursor: pointer; }
+    .v-share:hover { color: #fff; }
+    .m-share { margin-top: 1rem; display: inline-flex; align-items: center; gap: .5rem; font: 700 1rem 'Cairo', sans-serif; color: #6b7280; background: none; border: 0; padding: 0; cursor: pointer; }
+    .m-share:hover { color: #16625a; }
+    .ax-toast { position: fixed; left: 50%; bottom: calc(96px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); z-index: 10001; background: #0f4540; color: #fff; font: 700 .9rem 'Cairo', sans-serif; padding: .7rem 1.2rem; border-radius: 9999px; box-shadow: 0 10px 30px rgba(0,0,0,.25); opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; }
+    .ax-toast.on { opacity: 1; transform: translate(-50%, 0); }
+    @keyframes axPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(194,222,221,0); } 50% { box-shadow: 0 0 0 6px rgba(194,222,221,.9); } }
+    .ax-focus { animation: axPulse 1s ease 3; border-radius: 28px; }
+
+    /* ===== عارض الفيديو بكامل الشاشة (الجوال) ===== */
+    .vv { position: fixed; inset: 0; z-index: 9500; background: #000; display: none; font-family: 'Cairo', sans-serif; }
+    .vv.on { display: block; }
+    html.vv-lock, html.vv-lock body { overflow: hidden; }
+    .vv-feed { height: 100%; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; scrollbar-width: none; }
+    .vv-feed::-webkit-scrollbar { display: none; }
+    .vv-item { position: relative; height: 100vh; height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .vv-item video { width: 100%; height: 100%; object-fit: contain; background: #000; }
+    .vv-info { position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 18px calc(24px + env(safe-area-inset-bottom)); background: linear-gradient(transparent, rgba(0,0,0,.82)); color: #fff; pointer-events: none; }
+    .vv-info > * { pointer-events: auto; }
+    .vv-cat { display: inline-block; font-size: .75rem; font-weight: 700; background: rgba(255,255,255,.16); padding: .2rem .7rem; border-radius: 9999px; margin-bottom: .45rem; }
+    .vv-title { font-size: 1.4rem; font-weight: 800; line-height: 1.35; }
+    .vv-idea { font-size: .92rem; line-height: 1.75; color: rgba(255,255,255,.85); margin-top: .3rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .vv-actions { display: flex; gap: .5rem; margin-top: .8rem; }
+    .vv-actions button { display: inline-flex; align-items: center; gap: .45rem; font: 700 .85rem 'Cairo', sans-serif; color: #fff; background: rgba(255,255,255,.15); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.18); padding: .55rem 1rem; border-radius: 9999px; cursor: pointer; }
+    .vv-actions button:active { transform: scale(.95); }
+    .vv-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,.18); }
+    .vv-progress i { display: block; height: 100%; width: 0; background: #c2dedd; }
+    .vv-play { position: absolute; top: 50%; left: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; background: rgba(0,0,0,.45); color: #fff; display: none; align-items: center; justify-content: center; font-size: 1.6rem; pointer-events: none; }
+    .vv-item.paused .vv-play { display: flex; }
+    .vv-unmute { position: absolute; top: calc(70px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); font: 700 .85rem 'Cairo', sans-serif; color: #fff; background: rgba(0,0,0,.55); border: 0; padding: .55rem 1rem; border-radius: 9999px; display: none; cursor: pointer; }
+    .vv.muted .vv-item.active .vv-unmute { display: inline-flex; gap: .45rem; align-items: center; }
+    .vv-top { position: fixed; top: 0; left: 0; right: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: calc(12px + env(safe-area-inset-top)) 14px 12px; background: linear-gradient(rgba(0,0,0,.55), transparent); color: #fff; pointer-events: none; }
+    .vv-top > * { pointer-events: auto; }
+    .vv-close { width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 1.2rem; cursor: pointer; }
+    .vv-pos { font-size: .85rem; font-weight: 700; color: rgba(255,255,255,.85); direction: ltr; }
+    .vv-hint { position: absolute; bottom: calc(150px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); font-size: .8rem; font-weight: 700; color: rgba(255,255,255,.75); display: flex; flex-direction: column; align-items: center; gap: 2px; animation: vvHint 1.6s ease-in-out 3; pointer-events: none; }
+    @keyframes vvHint { 0%,100% { transform: translate(-50%, 0); opacity: .4; } 50% { transform: translate(-50%, -10px); opacity: 1; } }
+    .vv-sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; max-height: 72%; overflow-y: auto; background: #0f4540; color: #fff; border-radius: 24px 24px 0 0; padding: 10px 20px calc(24px + env(safe-area-inset-bottom)); transform: translateY(102%); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+    .vv-sheet.open { transform: translateY(0); }
+    .vv-sheet .bar { width: 44px; height: 5px; border-radius: 5px; background: rgba(255,255,255,.3); margin: 4px auto 14px; }
+    .vv-sheet h4 { font-size: 1.15rem; font-weight: 800; margin-bottom: .6rem; display: flex; justify-content: space-between; align-items: center; }
+    .vv-sheet h4 button { border: 0; background: rgba(255,255,255,.12); color: #fff; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; }
+    .vv-sheet p { line-height: 2; font-size: .98rem; color: rgba(255,255,255,.88); margin-bottom: .35rem; }
   </style>
+  <link rel="stylesheet" href="assets/tw.css"/>
 </head>
 <body class="bg-white">
   <!-- الشاشة الافتتاحية -->
@@ -871,6 +884,12 @@
         <p class="text-white/70 text-lg leading-loose">أحوّل القصائد والكلمات إلى مشاهد متحركة؛ لكل نص هويته البصرية الخاصة، من الخط واللون إلى الإيقاع والحركة. 43 عملاً مرئياً مرتبة في أقسام: المحتوى الإيماني، والقصائد، والمحتوى المالي، والإعلانات، والمونتاج. تحت كل فيديو فكرته ونصه كاملاً.</p>
       </div>
 
+      <div class="v-search" data-aos="fade-up">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="v-search" type="search" inputmode="search" autocomplete="off" placeholder="ابحث في الفيديوهات… مثلاً: الصبر، عقار، قصيدة" aria-label="ابحث في الفيديوهات"/>
+        <span id="v-search-n" aria-live="polite"></span>
+      </div>
+      <p id="v-empty" class="v-empty" hidden>ما لقيت فيديو بهذي الكلمة. جرّب كلمة ثانية.</p>
       <nav id="video-filters" class="flex flex-wrap justify-center gap-3 mb-14" data-aos="fade-up">
         <a class="vf-btn" href="#v-faith">محتوى إيماني <span>18</span></a>
         <a class="vf-btn" href="#v-poems">قصائد <span>7</span></a>
@@ -1877,6 +1896,7 @@
               اطلب مشروعاً مماثلاً
               <i class="fa-solid fa-arrow-left"></i>
             </a>
+            <button type="button" id="modal-share" class="m-share"><i class="fa-solid fa-share-nodes"></i> مشاركة العمل</button>
           </div>
         </div>
       </div>
@@ -1995,6 +2015,166 @@
       v.addEventListener('ended', () => { v.currentTime = 0; reset(); });
     });
 
+    // ===== أدوات مشتركة: الرسائل والمشاركة =====
+    const SITE_URL = 'https://ahmed-ax.github.io/AHMED/';
+    const toast = (() => { let el, t; return msg => { if (!el) { el = document.createElement('div'); el.className = 'ax-toast'; document.body.appendChild(el); } el.textContent = msg; el.classList.add('on'); clearTimeout(t); t = setTimeout(() => el.classList.remove('on'), 2200); }; })();
+    async function shareLink(hash, title) {
+      const url = SITE_URL + (hash ? '#' + hash : '');
+      if (navigator.share) { try { await navigator.share({ title: title, text: title + ' | أحمد، مصمم ومبدع بصري', url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+      try { await navigator.clipboard.writeText(url); toast('انسخ الرابط، تقدر تلصقه الحين'); }
+      catch (e) { window.prompt('انسخ الرابط:', url); }
+    }
+
+    // ===== روابط خاصة لكل عمل =====
+    const WORK_SLUGS = { 'متجر رشفة': 'rashfa', 'شعار نسيج': 'naseej', 'مطعم شفة': 'shafa', 'شعار آب جول بي': 'ab-jol-bi', 'عطور الركن العماني': 'alrukn-alomani', 'إيقاع كافيه': 'eqaa', 'تجديد شعار مدى': 'mada', 'شعار أفق': 'ofoq', 'شعار فلك': 'falak', 'شعار بتلة': 'batla', 'شعار وجهة': 'wejha', 'شعار دوارة': 'dawwara', 'شعار مسك الغنيم': 'misk-alghunaim', 'شعار إمتنان': 'imtinan', 'قاعة الأوسط': 'qaat-alawsat' };
+    let currentWork = null;
+    document.querySelectorAll('[onclick^="openModal("]').forEach(card => {
+      const m = card.getAttribute('onclick').match(/openModal\('([^']+)'/); if (!m) return;
+      const slug = WORK_SLUGS[m[1]] || ('work-' + Object.keys(WORK_SLUGS).length);
+      card.id = 'w-' + slug; card.dataset.title = m[1];
+      card.addEventListener('click', () => { currentWork = card; }, true);
+    });
+    document.getElementById('modal-share').addEventListener('click', () => { if (currentWork) shareLink(currentWork.id, currentWork.dataset.title); });
+
+    // ===== روابط ومشاركة لكل فيديو =====
+    const vItems = [...document.querySelectorAll('#video-grid .v-item')];
+    vItems.forEach(it => {
+      const src = it.querySelector('source').getAttribute('src');
+      const slug = src.split('/').pop().replace(/\.mp4$/, '');
+      it.id = 'vid-' + slug;
+      it.dataset.title = it.querySelector('h3').textContent.trim();
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'v-share';
+      b.innerHTML = '<i class="fa-solid fa-share-nodes"></i> مشاركة الفيديو';
+      b.addEventListener('click', () => shareLink(it.id, it.dataset.title));
+      const box = it.querySelector('.pt-5'); if (box) box.appendChild(b);
+    });
+
+    // ===== البحث في الفيديوهات =====
+    {
+      const norm = s => (s || '').replace(/[ً-ٰٟـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').toLowerCase();
+      vItems.forEach(it => { it._txt = norm(it.textContent + ' ' + it.dataset.cat); });
+      const input = document.getElementById('v-search'), cnt = document.getElementById('v-search-n'), empty = document.getElementById('v-empty');
+      const secs = [...document.querySelectorAll('#video-grid .v-sec')];
+      const chips = [...document.querySelectorAll('#video-filters .vf-btn')];
+      const run = () => {
+        const words = norm(input.value).split(/\s+/).filter(Boolean);
+        let total = 0;
+        vItems.forEach(it => { const ok = words.every(w => it._txt.includes(w)); it.classList.toggle('hide', !ok); it.classList.toggle('v-hit', ok && words.length > 0); if (ok) total++; });
+        secs.forEach(s => {
+          const n = s.querySelectorAll('.v-item:not(.hide)').length;
+          s.classList.toggle('v-none', n === 0);
+          const head = s.querySelector('.v-sec-head h3 span'); if (head) head.textContent = n;
+          const c = s.querySelector('.v-count'); if (c) c.lastChild.textContent = ' / ' + n;
+          const chip = chips.find(ch => ch.getAttribute('href') === '#' + s.id);
+          if (chip) { chip.style.display = n ? '' : 'none'; const sp = chip.querySelector('span'); if (sp) sp.textContent = n; }
+          const row = s.querySelector('.v-row'); if (row) { row.scrollLeft = 0; row.dispatchEvent(new Event('scroll')); }
+        });
+        cnt.textContent = words.length ? total + ' نتيجة' : '';
+        empty.hidden = total !== 0;
+      };
+      let t; input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 120); });
+      input.addEventListener('search', run);
+      input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); input.blur(); const first = document.querySelector('#video-grid .v-sec:not(.v-none)'); if (first) window.scrollTo({ top: first.getBoundingClientRect().top + scrollY - (innerWidth < 768 ? 140 : 100), behavior: 'smooth' }); } });
+    }
+
+    // ===== عارض الفيديو بكامل الشاشة مثل تيك توك (الجوال) =====
+    const VV = (() => {
+      let root, feed, sheet, pos, items = [], active = -1, io, open = false;
+      let VV_HINTED = false;
+      const isMobile = () => window.innerWidth < 768;
+      function build() {
+        root = document.createElement('div'); root.className = 'vv'; root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', 'عارض الفيديو');
+        root.innerHTML = '<div class="vv-top"><button type="button" class="vv-close" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button><span class="vv-pos"></span></div><div class="vv-feed"></div><div class="vv-sheet" aria-hidden="true"><div class="bar"></div><h4><span>نص الفيديو</span><button type="button" aria-label="إغلاق النص"><i class="fa-solid fa-xmark"></i></button></h4><div class="vv-sheet-body"></div></div>';
+        document.body.appendChild(root);
+        feed = root.querySelector('.vv-feed'); sheet = root.querySelector('.vv-sheet'); pos = root.querySelector('.vv-pos');
+        root.querySelector('.vv-close').addEventListener('click', () => close());
+        sheet.querySelector('h4 button').addEventListener('click', () => sheet.classList.remove('open'));
+        io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) activate(+e.target.dataset.i); }), { root: feed, threshold: [.6] });
+      }
+      function render() {
+        const list = vItems.filter(it => !it.classList.contains('hide'));
+        feed.innerHTML = ''; items = list.map((it, i) => {
+          const sec = document.createElement('section'); sec.className = 'vv-item paused'; sec.dataset.i = i;
+          const src = it.querySelector('source').getAttribute('src');
+          const poster = it.querySelector('video').getAttribute('poster') || it.querySelector('video').dataset.poster || '';
+          const idea = it.querySelector('.v-idea p'); const txt = it.querySelector('.v-text-body');
+          sec.innerHTML = '<video playsinline preload="none" loop></video><span class="vv-play"><i class="fa-solid fa-play"></i></span><button type="button" class="vv-unmute"><i class="fa-solid fa-volume-high"></i> اضغط لتشغيل الصوت</button><div class="vv-info"><span class="vv-cat"></span><div class="vv-title"></div><p class="vv-idea"></p><div class="vv-actions"><button type="button" data-a="text"><i class="fa-solid fa-align-right"></i> نص الفيديو</button><button type="button" data-a="share"><i class="fa-solid fa-share-nodes"></i> مشاركة</button></div></div><div class="vv-progress"><i></i></div>';
+          sec.querySelector('.vv-cat').textContent = it.dataset.cat;
+          sec.querySelector('.vv-title').textContent = it.dataset.title;
+          sec.querySelector('.vv-idea').textContent = idea ? idea.textContent : '';
+          const v = sec.querySelector('video'); v.poster = poster; v.dataset.src = src;
+          const bar = sec.querySelector('.vv-progress i');
+          v.addEventListener('timeupdate', () => { if (v.duration) bar.style.width = (v.currentTime / v.duration * 100) + '%'; });
+          v.addEventListener('play', () => sec.classList.remove('paused'));
+          v.addEventListener('pause', () => sec.classList.add('paused'));
+          v.addEventListener('click', () => { if (v.paused) playV(v); else v.pause(); });
+          sec.querySelector('.vv-unmute').addEventListener('click', () => { v.muted = false; root.classList.remove('muted'); v.play().catch(() => {}); });
+          sec.querySelector('[data-a="text"]').addEventListener('click', () => { sheet.querySelector('h4 span').textContent = it.dataset.title; sheet.querySelector('.vv-sheet-body').innerHTML = txt ? txt.innerHTML : ''; sheet.scrollTop = 0; sheet.classList.add('open'); });
+          sec.querySelector('[data-a="share"]').addEventListener('click', () => shareLink(it.id, it.dataset.title));
+          feed.appendChild(sec); io.observe(sec);
+          return { it, sec, v };
+        });
+      }
+      function playV(v) {
+        v.muted = root.classList.contains('muted');
+        const p = v.play(); if (p) p.catch(() => { v.muted = true; root.classList.add('muted'); v.play().catch(() => {}); });
+      }
+      function load(i) { const o = items[i]; if (o && !o.v.src) { o.v.src = o.v.dataset.src; o.v.preload = 'auto'; } }
+      function activate(i) {
+        if (i === active || !items[i]) return;
+        if (items[active]) { items[active].v.pause(); items[active].sec.classList.remove('active'); }
+        active = i; const o = items[i]; o.sec.classList.add('active');
+        pos.textContent = (i + 1) + ' / ' + items.length;
+        sheet.classList.remove('open');
+        load(i); load(i + 1); load(i - 1);
+        o.v.currentTime = 0; playV(o.v);
+      }
+      function openAt(itemEl) {
+        if (!root) build();
+        document.querySelectorAll('#video-grid video').forEach(x => x.pause());
+        render(); root.classList.remove('muted');
+        const idx = Math.max(0, items.findIndex(o => o.it === itemEl));
+        root.classList.add('on'); document.documentElement.classList.add('vv-lock'); open = true; active = -1;
+        if (!history.state || !history.state.vv) history.pushState({ vv: 1 }, '');
+        feed.scrollTop = items[idx].sec.offsetTop;
+        if (!VV_HINTED && idx < items.length - 1) { VV_HINTED = true; items[idx].sec.insertAdjacentHTML('beforeend', '<span class="vv-hint"><i class="fa-solid fa-chevron-up"></i>اسحب لفوق للفيديو التالي</span>'); }
+        activate(idx);
+      }
+      function close(fromBack) {
+        if (!open) return;
+        if (!fromBack && history.state && history.state.vv) { history.back(); return; }
+        open = false; items.forEach(o => { o.v.pause(); o.v.removeAttribute('src'); o.v.load(); });
+        root.classList.remove('on'); sheet.classList.remove('open'); document.documentElement.classList.remove('vv-lock');
+      }
+      window.addEventListener('popstate', () => { if (open) close(true); });
+      document.addEventListener('keydown', e => { if (open && e.key === 'Escape') close(); });
+      document.addEventListener('click', e => {
+        const ov = e.target.closest('#video-grid .v-overlay'); if (!ov || !isMobile()) return;
+        const row = ov.closest('.v-row'); if (row && row.dataset.dragged === '1') return;
+        e.preventDefault(); e.stopPropagation(); openAt(ov.closest('.v-item'));
+      }, true);
+      return { openAt, isMobile };
+    })();
+
+    // ===== فتح الرابط الخاص على العمل أو الفيديو =====
+    function openFromHash() {
+      const h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+      const el = document.getElementById(h); if (!el) return;
+      if (h.startsWith('w-')) {
+        const row = el.parentElement;
+        window.scrollTo({ top: row.getBoundingClientRect().top + scrollY - 120, behavior: 'smooth' });
+        if (row.scrollWidth > row.clientWidth) row.scrollLeft = el.offsetLeft - (row.clientWidth - el.offsetWidth) / 2;
+        setTimeout(() => el.click(), 700);
+      } else if (h.startsWith('vid-')) {
+        if (VV.isMobile()) { VV.openAt(el); return; }
+        window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 120, behavior: 'smooth' });
+        const row = el.parentElement; if (row.scrollWidth > row.clientWidth) row.scrollLeft = el.offsetLeft - (row.clientWidth - el.offsetWidth) / 2;
+        const card = el.querySelector('.vcard'); card.classList.add('ax-focus'); setTimeout(() => card.classList.remove('ax-focus'), 3200);
+      }
+    }
+    if (window.__introDone || !document.getElementById('intro')) setTimeout(openFromHash, 300);
+    else window.addEventListener('intro:done', () => setTimeout(openFromHash, 500), { once: true });
+
     // تحميل أغلفة الفيديو عند الاقتراب منها
     {
       const vids = [...document.querySelectorAll('video[data-poster]')];
@@ -2051,8 +2231,8 @@
       const upd = () => { const max = row.scrollWidth - row.clientWidth, x = Math.abs(row.scrollLeft); prev.disabled = x < 4; next.disabled = x > max - 4; };
       row.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true }); window.addEventListener('resize', upd); upd();
       let sx = 0, sl = 0, drag = false, moved = false;
-      row.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || row.scrollWidth <= row.clientWidth) return; e.preventDefault(); drag = true; moved = false; sx = e.clientX; sl = row.scrollLeft; row.style.scrollSnapType = 'none'; row.style.cursor = 'grabbing'; });
-      window.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - sx; if (Math.abs(dx) > 6) moved = true; row.scrollLeft = sl - dx; });
+      row.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || row.scrollWidth <= row.clientWidth) return; e.preventDefault(); drag = true; moved = false; row.dataset.dragged = ''; sx = e.clientX; sl = row.scrollLeft; row.style.scrollSnapType = 'none'; row.style.cursor = 'grabbing'; });
+      window.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - sx; if (Math.abs(dx) > 6) { moved = true; row.dataset.dragged = '1'; } row.scrollLeft = sl - dx; });
       window.addEventListener('pointerup', () => { if (!drag) return; drag = false; row.style.cursor = ''; row.style.scrollSnapType = ''; });
       row.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
     });
