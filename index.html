@@ -9,6 +9,35 @@
   <meta name="apple-mobile-web-app-capable" content="yes"/>
   <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
   <meta name="apple-mobile-web-app-title" content="أحمد"/>
+  <link rel="preload" as="image" href="https://i.ibb.co/SDJYLgzQ/Artboard-1.jpg"/>
+  <style>
+    /* ===== الشاشة الافتتاحية ===== */
+    html.intro-on, html.intro-on body { overflow: hidden; }
+    #intro, #intro-bg2 { position: fixed; inset: 0; will-change: transform; transition: transform .95s cubic-bezier(.76,0,.24,1); }
+    #intro-bg2 { z-index: 9998; background: #e8f4f3; transition-delay: .12s; }
+    #intro { z-index: 9999; display: flex; align-items: center; justify-content: center; overflow: hidden; color: #fff; font-family: 'Cairo', sans-serif; background: radial-gradient(120% 85% at 50% 42%, #1d7d73 0%, #16625a 42%, #0f4540 100%); cursor: pointer; }
+    #intro.out, #intro-bg2.out { transform: translateY(-101%); }
+    #intro .in-glow { position: absolute; border-radius: 50%; border: 1px solid rgba(255,255,255,.07); width: 70vmax; height: 70vmax; animation: inGlow 2.6s ease-out both; }
+    #intro .in-glow.g2 { width: 46vmax; height: 46vmax; animation-delay: .15s; border-color: rgba(194,222,221,.1); }
+    #intro .in-stage { position: relative; display: flex; flex-direction: column; align-items: center; transition: opacity .45s, transform .6s cubic-bezier(.76,0,.24,1); }
+    #intro.out .in-stage { opacity: 0; transform: translateY(-40px); }
+    #intro .in-logo { position: relative; width: 138px; height: 138px; animation: inPop .9s cubic-bezier(.2,.9,.3,1.15) .15s both; }
+    #intro .in-logo svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+    #intro .in-ring { fill: none; stroke: #c2dedd; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 415; stroke-dashoffset: 415; animation: inRing 1.15s cubic-bezier(.65,0,.35,1) .3s forwards; }
+    #intro .in-logo img { position: absolute; inset: 9px; width: calc(100% - 18px); height: calc(100% - 18px); border-radius: 50%; object-fit: cover; box-shadow: 0 18px 40px rgba(0,0,0,.28); }
+    #intro .in-name { overflow: hidden; margin-top: 26px; line-height: 1.25; }
+    #intro .in-name span { display: block; font-size: 3.1rem; font-weight: 800; letter-spacing: .5px; animation: inUp .8s cubic-bezier(.2,.8,.2,1) .6s both; }
+    #intro .in-line { width: 64px; height: 3px; border-radius: 3px; background: #c2dedd; margin: 10px 0 12px; transform-origin: center; animation: inLine .7s cubic-bezier(.65,0,.35,1) .95s both; }
+    #intro .in-sub { font-size: 1.05rem; font-weight: 600; color: #c2dedd; animation: inFade .7s ease 1.1s both; }
+    #intro .in-skip { position: absolute; bottom: calc(28px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); font: 600 .85rem 'Cairo', sans-serif; color: rgba(255,255,255,.55); background: none; border: 0; padding: 10px 16px; cursor: pointer; animation: inFade .6s ease 1.3s both; }
+    @keyframes inPop { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: scale(1); } }
+    @keyframes inRing { to { stroke-dashoffset: 0; } }
+    @keyframes inUp { from { transform: translateY(110%); } to { transform: translateY(0); } }
+    @keyframes inLine { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes inFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes inGlow { from { opacity: 0; transform: scale(.55); } to { opacity: 1; transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { #intro *, #intro, #intro-bg2 { animation-duration: .01s !important; animation-delay: 0s !important; transition-duration: .3s !important; } }
+  </style>
   <title>أحمد | مصمم ومبدع بصري</title>
 
   <!-- ===================================================
@@ -312,6 +341,38 @@
   </style>
 </head>
 <body class="bg-white">
+  <!-- الشاشة الافتتاحية -->
+  <div id="intro-bg2" aria-hidden="true"></div>
+  <div id="intro" aria-hidden="true">
+    <span class="in-glow"></span><span class="in-glow g2"></span>
+    <div class="in-stage">
+      <div class="in-logo">
+        <svg viewBox="0 0 140 140"><circle class="in-ring" cx="70" cy="70" r="66"/></svg>
+        <img src="https://i.ibb.co/SDJYLgzQ/Artboard-1.jpg" alt=""/>
+      </div>
+      <div class="in-name"><span>أحمد</span></div>
+      <div class="in-line"></div>
+      <div class="in-sub">مصمم ومبدع بصري</div>
+    </div>
+    <button type="button" class="in-skip">تخطّي</button>
+  </div>
+  <script>
+    (function () {
+      var d = document.documentElement, el = document.getElementById('intro'), b2 = document.getElementById('intro-bg2');
+      var meta = document.querySelector('meta[name="theme-color"]'), oldTheme = meta && meta.content;
+      d.classList.add('intro-on'); if (meta) meta.content = '#16625a';
+      var done = false;
+      function end() {
+        if (done) return; done = true; window.__introDone = true;
+        el.classList.add('out'); b2.classList.add('out');
+        setTimeout(function () { d.classList.remove('intro-on'); if (meta) meta.content = oldTheme; window.dispatchEvent(new Event('intro:done')); }, 350);
+        setTimeout(function () { el.remove(); b2.remove(); }, 1400);
+      }
+      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      setTimeout(end, reduce ? 900 : 2400);
+      el.addEventListener('click', end);
+    })();
+  </script>
 
   <!-- خلفية متحركة -->
   <div class="bg-animated" id="mouse-gradient"></div>
@@ -1827,11 +1888,13 @@
        =================================================== -->
   <script>
     // تهيئة AOS
-    AOS.init({
+    const startAOS = () => AOS.init({
       duration: 1000,
       once: window.innerWidth < 768,
       mirror: window.innerWidth >= 768
     });
+    if (window.__introDone || !document.getElementById('intro')) startAOS();
+    else window.addEventListener('intro:done', startAOS, { once: true });
 
     // تحديث السنة
     document.getElementById('year').textContent = new Date().getFullYear();
