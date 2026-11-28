@@ -350,6 +350,85 @@
     .vv-sheet h4 { font-size: 1.15rem; font-weight: 800; margin-bottom: .6rem; display: flex; justify-content: space-between; align-items: center; }
     .vv-sheet h4 button { border: 0; background: rgba(255,255,255,.12); color: #fff; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; }
     .vv-sheet p { line-height: 2; font-size: .98rem; color: rgba(255,255,255,.88); margin-bottom: .35rem; }
+
+    /* ===== فلتر الأعمال وملف PDF ===== */
+    .pf-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; }
+    .pf-filters { display: flex; gap: .5rem; flex-wrap: wrap; }
+    .pf-chip { font: 700 .92rem 'Cairo', sans-serif; padding: .55rem 1.15rem; border-radius: 9999px; border: 1px solid #c2dedd; background: #fff; color: #16625a; cursor: pointer; transition: background .2s, color .2s, transform .15s; }
+    .pf-chip:hover { background: #e8f4f3; }
+    .pf-chip.on { background: #16625a; border-color: #16625a; color: #fff; }
+    .pf-chip:active { transform: scale(.95); }
+    .pf-pdf { display: inline-flex; align-items: center; gap: .5rem; font: 700 .95rem 'Cairo', sans-serif; color: #16625a; padding: .55rem 1.1rem; border-radius: 9999px; background: #e8f4f3; text-decoration: none; transition: background .2s; }
+    .pf-pdf:hover { background: #c2dedd; }
+    .pf-off { display: none !important; }
+
+    /* ===== ألوان الهوية ===== */
+    .m-colors { margin-top: 1.5rem; }
+    .m-colors > p { font-size: .9rem; font-weight: 700; color: #374151; margin-bottom: .6rem; }
+    .m-colors > p span { font-weight: 600; color: #9ca3af; font-size: .78rem; margin-inline-start: .4rem; }
+    .m-sw { display: flex; gap: .6rem; flex-wrap: wrap; }
+    .m-sw button { display: flex; flex-direction: column; align-items: center; gap: .3rem; background: none; border: 0; padding: 0; cursor: pointer; font: 600 .7rem 'Cairo', sans-serif; color: #6b7280; direction: ltr; }
+    .m-sw i { width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08), 0 4px 10px rgba(0,0,0,.08); transition: transform .15s; }
+    .m-sw button:hover i { transform: scale(1.1); }
+
+    /* ===== كيف أشتغل ===== */
+    .ps-sec { padding: 6rem 0; background: #fff; }
+    .ps-kicker { display: inline-block; font-size: .85rem; font-weight: 700; color: #16625a; background: #e8f4f3; padding: .35rem 1rem; border-radius: 9999px; margin-bottom: 1rem; }
+    .ps-title { font-size: 2.25rem; font-weight: 800; color: #111827; margin-bottom: .75rem; }
+    .ps-lead { color: #6b7280; font-size: 1.1rem; }
+    .ps-grid { list-style: none; margin: 0 auto; padding: 0; max-width: 72rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; counter-reset: s; }
+    .ps-step { position: relative; background: #fff; border: 1px solid #eef2f1; border-radius: 28px; padding: 2rem 1.5rem 1.75rem; box-shadow: 0 10px 30px rgba(15,69,64,.06); transition: transform .3s, box-shadow .3s; }
+    .ps-step:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(15,69,64,.12); }
+    .ps-step i { display: flex; width: 56px; height: 56px; border-radius: 18px; align-items: center; justify-content: center; background: #e8f4f3; color: #16625a; font-size: 1.35rem; margin-bottom: 1.1rem; }
+    .ps-num { position: absolute; top: 1.2rem; left: 1.4rem; font-size: 2.6rem; font-weight: 800; color: #e8f4f3; line-height: 1; }
+    .ps-step h3 { font-size: 1.2rem; font-weight: 800; color: #111827; margin-bottom: .45rem; }
+    .ps-step p { color: #6b7280; line-height: 1.8; }
+    @media (max-width: 1023px) { .ps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+    /* ===== نموذج اطلب مشروعك ===== */
+    .rq { max-width: 44rem; margin: 0 auto 1.5rem; background: #fff; color: #111827; border-radius: 32px; padding: 2rem; text-align: right; box-shadow: 0 25px 60px rgba(0,0,0,.18); }
+    .rq-h { font-size: 1.6rem; font-weight: 800; color: #16625a; }
+    .rq-sub { color: #6b7280; margin: .25rem 0 1.25rem; }
+    .rq-f { border: 0; padding: 0; margin: 0 0 1rem; }
+    .rq-f legend, .rq-in > span { display: block; font-weight: 700; font-size: .95rem; color: #374151; margin-bottom: .5rem; }
+    .rq-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .rq-chips label { cursor: pointer; }
+    .rq-chips input { position: absolute; opacity: 0; pointer-events: none; }
+    .rq-chips span { display: inline-block; font-weight: 700; font-size: .9rem; padding: .55rem 1rem; border-radius: 9999px; border: 1px solid #c2dedd; color: #16625a; transition: background .2s, color .2s; }
+    .rq-chips input:checked + span { background: #16625a; border-color: #16625a; color: #fff; }
+    .rq-chips input:focus-visible + span { outline: 2px solid #16625a; outline-offset: 2px; }
+    .rq-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .rq-in { display: block; margin-bottom: 1rem; }
+    .rq-in input, .rq-in select, .rq-in textarea { width: 100%; font: 600 1rem 'Cairo', sans-serif; color: #111827; background: #f6faf9; border: 1px solid #dbe8e6; border-radius: 16px; padding: .8rem 1rem; outline: none; transition: border-color .2s, background .2s; }
+    .rq-in textarea { resize: vertical; min-height: 110px; line-height: 1.8; }
+    .rq-in input:focus, .rq-in select:focus, .rq-in textarea:focus { border-color: #16625a; background: #fff; }
+    .rq-err { color: #b42318; font-weight: 700; font-size: .9rem; margin-bottom: .75rem; }
+    .rq-btn { width: 100%; display: flex; align-items: center; justify-content: center; gap: .6rem; font: 800 1.1rem 'Cairo', sans-serif; color: #fff; background: #16625a; border: 0; border-radius: 18px; padding: 1rem; cursor: pointer; transition: background .2s, transform .15s; }
+    .rq-btn:hover { background: #0f4540; }
+    .rq-btn:active { transform: scale(.98); }
+    .rq-btn i { font-size: 1.4rem; }
+    .rq-or { color: #c2dedd; font-weight: 700; margin: 1.5rem 0 1.25rem; }
+    @media (max-width: 767px) {
+      .pf-tools { margin-bottom: 1.25rem; gap: .75rem; }
+      .pf-filters { flex-wrap: nowrap; overflow-x: auto; margin: 0 -1.5rem; padding: 2px 1.5rem 4px; scrollbar-width: none; width: calc(100% + 3rem); }
+      .pf-filters::-webkit-scrollbar { display: none; }
+      .pf-chip { flex: none; }
+      .pf-pdf { width: 100%; justify-content: center; }
+      .ps-sec { padding: 4rem 0; }
+      .ps-title { font-size: 1.8rem; }
+      .ps-grid { gap: 1rem; }
+      .ps-step { padding: 1.4rem 1.1rem; border-radius: 22px; }
+      .ps-step i { width: 46px; height: 46px; font-size: 1.1rem; margin-bottom: .8rem; border-radius: 14px; }
+      .ps-num { font-size: 2rem; top: 1rem; left: 1rem; }
+      .ps-step h3 { font-size: 1.05rem; }
+      .ps-step p { font-size: .9rem; line-height: 1.7; }
+      .rq { padding: 1.4rem 1.1rem; border-radius: 26px; }
+      .rq-row { grid-template-columns: 1fr; gap: 0; }
+    }
+
+    /* ===== معاينة الفيديو بالماوس ===== */
+    .vcard.previewing .v-overlay { background: linear-gradient(transparent 55%, rgba(0,0,0,.65)); }
+    .vcard.previewing .v-play { opacity: .85; transform: scale(.9); }
   </style>
   <link rel="stylesheet" href="assets/tw.css"/>
 </head>
@@ -499,6 +578,16 @@
       </div>
 
       <!-- شبكة الأعمال -->
+      <div class="pf-tools" data-aos="fade-up">
+        <div class="pf-filters" role="tablist" aria-label="تصنيف الأعمال">
+          <button type="button" class="pf-chip on" data-f="all">الكل</button>
+          <button type="button" class="pf-chip" data-f="id">هويات بصرية</button>
+          <button type="button" class="pf-chip" data-f="logo">شعارات</button>
+          <button type="button" class="pf-chip" data-f="food">مطاعم وكافيهات</button>
+          <button type="button" class="pf-chip" data-f="scent">عطور</button>
+        </div>
+        <a class="pf-pdf" href="assets/ahmed-portfolio.pdf" download="أعمال-أحمد.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> حمّل ملف أعمالي PDF</a>
+      </div>
       <div class="pf-hint"><span>اسحب لباقي الأعمال <i class="fa-solid fa-arrow-left"></i></span><span><b id="pf-count">1</b> / <span id="pf-total"></span></span></div>
       <div class="pf-row grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         
@@ -1811,6 +1900,22 @@
   <!-- ===================================================
        قسم التواصل (Contact)
        =================================================== -->
+  <section id="process" class="ps-sec">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <span class="ps-kicker">من الفكرة للتسليم</span>
+        <h2 class="ps-title">كيف أشتغل معك؟</h2>
+        <p class="ps-lead">أربع خطوات واضحة، وتكون معي في كل خطوة.</p>
+      </div>
+      <ol class="ps-grid">
+        <li class="ps-step" data-aos="fade-up"><span class="ps-num">١</span><i class="fa-solid fa-comments"></i><h3>نسمع فكرتك</h3><p>نتكلم عن مشروعك وجمهورك، والإحساس اللي تبيه يوصل للناس.</p></li>
+        <li class="ps-step" data-aos="fade-up" data-aos-delay="100"><span class="ps-num">٢</span><i class="fa-solid fa-pencil"></i><h3>بحث واسكتشات</h3><p>أدرس مجالك وأرسم اتجاهات للفكرة، وتختار اللي يمثلك.</p></li>
+        <li class="ps-step" data-aos="fade-up" data-aos-delay="200"><span class="ps-num">٣</span><i class="fa-solid fa-pen-ruler"></i><h3>تصميم وتعديلات</h3><p>أطوّر الاتجاه اللي اخترته، ونعدّل مع بعض لين يطلع مثل ما تبي.</p></li>
+        <li class="ps-step" data-aos="fade-up" data-aos-delay="300"><span class="ps-num">٤</span><i class="fa-solid fa-box-open"></i><h3>تسليم الملفات</h3><p>تستلم ملفاتك جاهزة للطباعة والسوشال ميديا.</p></li>
+      </ol>
+    </div>
+  </section>
+
   <section id="contact" class="py-24 bg-olive text-white relative overflow-hidden">
     <!-- خلفية متحركة للقسم -->
     <div class="absolute inset-0 opacity-10">
@@ -1823,6 +1928,31 @@
       <p class="text-olive-muted text-lg mb-12 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
         أنا هنا لمساعدتك في تحويل أفكارك إلى واقع بصري مبهر. تواصل معي مباشرة عبر القنوات التالية.
       </p>
+
+      <form id="rq-form" class="rq" data-aos="fade-up" novalidate>
+        <h3 class="rq-h">اطلب مشروعك</h3>
+        <p class="rq-sub">عبّ الطلب، وتوصلني رسالتك مرتبة على واتساب.</p>
+        <fieldset class="rq-f">
+          <legend>وش تبي أصمم لك؟</legend>
+          <div class="rq-chips">
+            <label><input type="radio" name="svc" value="هوية بصرية كاملة"/><span>هوية بصرية كاملة</span></label>
+            <label><input type="radio" name="svc" value="شعار"/><span>شعار</span></label>
+            <label><input type="radio" name="svc" value="فيديو موشن جرافيك"/><span>فيديو موشن جرافيك</span></label>
+            <label><input type="radio" name="svc" value="إعلان أو تصميم سوشال"/><span>إعلان أو تصميم سوشال</span></label>
+            <label><input type="radio" name="svc" value="شي ثاني"/><span>شي ثاني</span></label>
+          </div>
+        </fieldset>
+        <div class="rq-row">
+          <label class="rq-in"><span>اسمك</span><input type="text" name="name" autocomplete="name" placeholder="مثلاً: محمد"/></label>
+          <label class="rq-in"><span>متى تحتاجه؟</span>
+            <select name="when"><option value="">اختر</option><option>خلال أسبوع</option><option>خلال أسبوعين</option><option>خلال شهر</option><option>ما عندي وقت محدد</option></select>
+          </label>
+        </div>
+        <label class="rq-in"><span>اكتب فكرتك أو اسم مشروعك</span><textarea name="idea" rows="4" placeholder="مثلاً: كافيه مختص في الرياض، أبي شعار وهوية بسيطة وفخمة"></textarea></label>
+        <p class="rq-err" id="rq-err" hidden></p>
+        <button type="submit" class="rq-btn"><i class="fa-brands fa-whatsapp"></i> أرسل الطلب عبر واتساب</button>
+      </form>
+      <p class="rq-or" data-aos="fade-up">أو تواصل معي مباشرة</p>
 
       <div class="flex flex-wrap justify-center gap-6" data-aos="zoom-in">
         <a href="https://wa.me/966507440452" target="_blank" class="bg-white text-olive px-10 py-5 rounded-2xl font-bold text-xl shadow-2xl hover:scale-105 transition-transform flex items-center gap-4 group animate-continuous-pulse">
@@ -1884,6 +2014,10 @@
           <span id="modal-tag" class="text-olive font-bold text-sm mb-4 block"></span>
           <h3 id="modal-title" class="text-3xl font-extrabold text-gray-900 mb-6"></h3>
           <p id="modal-desc" class="text-gray-600 leading-relaxed text-lg"></p>
+          <div id="modal-colors" class="m-colors" hidden>
+            <p>ألوان الهوية <span>اضغط على اللون لنسخه</span></p>
+            <div class="m-sw"></div>
+          </div>
           
           <!-- عرض الصور الإضافية -->
           <div id="image-gallery" class="mt-8 hidden">
@@ -2174,6 +2308,60 @@
     }
     if (window.__introDone || !document.getElementById('intro')) setTimeout(openFromHash, 300);
     else window.addEventListener('intro:done', () => setTimeout(openFromHash, 500), { once: true });
+
+    // ===== فلتر الأعمال =====
+    {
+      const CATS = { rashfa: 'id food', naseej: 'id', shafa: 'id food', 'ab-jol-bi': 'logo', 'alrukn-alomani': 'id scent', eqaa: 'logo food', mada: 'logo', ofoq: 'logo', falak: 'logo', batla: 'id', wejha: 'id', dawwara: 'id food', 'misk-alghunaim': 'logo scent', imtinan: 'id', 'qaat-alawsat': 'id' };
+      const row = document.querySelector('.pf-row'); const cards = [...row.children];
+      const total = document.getElementById('pf-total'); const cnt = document.getElementById('pf-count');
+      document.querySelectorAll('.pf-chip').forEach(ch => ch.addEventListener('click', () => {
+        document.querySelectorAll('.pf-chip').forEach(c => c.classList.toggle('on', c === ch));
+        const f = ch.dataset.f; let n = 0;
+        cards.forEach(c => { const ok = f === 'all' || (CATS[(c.id || '').slice(2)] || '').split(' ').includes(f); c.classList.toggle('pf-off', !ok); if (ok) n++; });
+        if (total) total.textContent = n; if (cnt) cnt.textContent = 1;
+        row.scrollLeft = 0; row.dispatchEvent(new Event('scroll'));
+        if (window.AOS) AOS.refresh();
+      }));
+    }
+
+    // ===== ألوان الهوية في نافذة العمل =====
+    {
+      const PAL = {"rashfa": ["#55553C", "#C75124", "#E8DACF", "#CEAE95"], "naseej": ["#B5935D"], "shafa": ["#C9A16A", "#396D4E", "#EBE3D5"], "ab-jol-bi": ["#4C061E", "#D27A21", "#EDD0B4", "#893D24"], "alrukn-alomani": ["#450F43", "#D6B565", "#73444C"], "eqaa": ["#B88C46", "#413329"], "mada": ["#7FBB00", "#009EDE"], "ofoq": ["#0B1728", "#C59938"], "falak": ["#490D89", "#1794AC", "#54409C"], "batla": ["#2D3C2A", "#D09894"], "wejha": ["#DBA726", "#2B2B2B", "#E8D39F"], "dawwara": ["#F8931D", "#5E2A2C", "#3D2215", "#9E6330"], "misk-alghunaim": ["#17140B", "#C1AA73", "#63573A"], "imtinan": ["#D26E61", "#D8AA62"], "qaat-alawsat": ["#22423B", "#94906E"]};
+      const box = document.getElementById('modal-colors'), sw = box.querySelector('.m-sw');
+      document.querySelectorAll('[onclick^="openModal("]').forEach(card => card.addEventListener('click', () => {
+        const cols = PAL[(card.id || '').slice(2)] || [];
+        sw.innerHTML = ''; box.hidden = !cols.length;
+        cols.forEach(hex => { const b = document.createElement('button'); b.type = 'button'; b.title = 'نسخ ' + hex; b.innerHTML = '<i></i>' + hex; b.querySelector('i').style.background = hex; b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(hex); toast('انسخ اللون ' + hex); } catch (e) { toast(hex); } }); sw.appendChild(b); });
+      }));
+    }
+
+    // ===== نموذج اطلب مشروعك =====
+    document.getElementById('rq-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = e.target, err = document.getElementById('rq-err');
+      const svc = (f.querySelector('input[name="svc"]:checked') || {}).value, idea = f.idea.value.trim();
+      if (!svc) { err.textContent = 'اختر وش تبي أصمم لك.'; err.hidden = false; return; }
+      if (idea.length < 3) { err.textContent = 'اكتب فكرتك أو اسم مشروعك.'; err.hidden = false; f.idea.focus(); return; }
+      err.hidden = true;
+      const lines = ['السلام عليكم أحمد،', 'أبي أطلب: ' + svc];
+      if (f.name.value.trim()) lines.push('الاسم: ' + f.name.value.trim());
+      if (f.when.value) lines.push('وقت التسليم: ' + f.when.value);
+      lines.push('الفكرة: ' + idea, '', '(من موقعك)');
+      window.open('https://wa.me/966507440452?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+    });
+
+    // ===== معاينة الفيديو بالماوس (الكمبيوتر) =====
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.querySelectorAll('#video-grid [data-vcard]').forEach(card => {
+        const v = card.querySelector('video'); let t;
+        card.addEventListener('mouseenter', () => { if (innerWidth < 768 || card.classList.contains('playing')) return; t = setTimeout(() => { v.muted = true; v.preload = 'auto'; card.classList.add('previewing'); v.play().catch(() => {}); }, 250); });
+        card.addEventListener('mouseleave', () => { clearTimeout(t); if (card.classList.contains('previewing') && !card.classList.contains('playing')) { v.pause(); v.currentTime = 0; } card.classList.remove('previewing'); v.muted = false; });
+        card.querySelector('.v-overlay').addEventListener('click', () => { clearTimeout(t); card.classList.remove('previewing'); v.muted = false; v.currentTime = 0; }, true);
+      });
+    }
+
+    // ===== يشتغل بدون نت (Service Worker) =====
+    if ('serviceWorker' in navigator && location.protocol === 'https:') window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 
     // تحميل أغلفة الفيديو عند الاقتراب منها
     {
