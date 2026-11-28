@@ -1,6 +1,6 @@
 // يخلي الموقع يفتح حتى لو النت ضعيف أو مقطوع
 const V = 'ahmed-v2';
-const CORE = ['./', './assets/tw.css', './assets/icon-192.png', './assets/icon-512.png', './assets/manifest.webmanifest', './assets/img/logo.webp'];
+const CORE = ['./', './assets/tw.css', './assets/icon-192.png', './assets/icon-512.png', './assets/manifest.webmanifest', './assets/logo.webp'];
 const CDN = /(^|\.)(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
 
 self.addEventListener('install', e => {
