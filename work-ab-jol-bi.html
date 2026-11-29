@@ -61,6 +61,24 @@ h1{font-size:2.4rem;font-weight:800;line-height:1.3;margin:14px 0 12px}
 .ba-line{position:absolute;top:0;bottom:0;width:3px;background:#16625a;transform:translateX(-50%);pointer-events:none}.ba-line span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#16625a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 6px 18px rgba(0,0,0,.2)}
 .ba-tag{position:absolute;top:14px;background:rgba(17,24,39,.75);color:#fff;font-size:.8rem;font-weight:700;padding:3px 12px;border-radius:999px;pointer-events:none}.ba-tag.l{left:14px}.ba-tag.r{right:14px}
 .ba-box input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.case{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.case h2{grid-column:1/-1;font-size:1.6rem;font-weight:800;margin-bottom:2px}
+.case div{background:#f7faf9;border:1px solid #eef2f1;border-radius:22px;padding:22px}.case b{display:flex;align-items:center;gap:8px;color:#16625a;font-weight:800;margin-bottom:8px}.case b i{width:30px;height:30px;border-radius:10px;background:#16625a;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:.85rem}
+.case p{color:#4b5563;line-height:1.9}.case ul{padding:0 18px 0 0;color:#4b5563;line-height:2}
+.rel{margin-top:56px}.rel h2{font-size:1.6rem;font-weight:800;margin-bottom:16px}.rel-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rel-g a{display:block;border:1px solid #eef2f1;border-radius:22px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s}.rel-g a:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,69,64,.12)}
+.rel-g img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#f4f8f7;padding:14px}.rel-g.v img{aspect-ratio:9/14;object-fit:cover;padding:0;background:#111}
+.rel-g span{display:block;padding:12px 16px}.rel-g b{display:block;font-weight:800}.rel-g small{color:#6b7280}
+.stage img{cursor:zoom-in}.zoom-hint{position:absolute;bottom:14px;left:14px;background:rgba(17,24,39,.7);color:#fff;font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:999px;pointer-events:none}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,20,19,.94);display:none;flex-direction:column}.lb.on{display:flex}
+.lb-top{display:flex;justify-content:space-between;align-items:center;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 10px;font-weight:700}
+.lb-top button{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:999px;padding:8px 16px;font-weight:700}
+.lb-s{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.lb-s::-webkit-scrollbar{display:none}
+.lb-s figure{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:10px 16px;overflow:hidden}
+.lb-s img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;transition:transform .25s;cursor:zoom-in;touch-action:pinch-zoom pan-x pan-y}.lb-s img.z{transform:scale(2.2);cursor:zoom-out}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:1.3rem}.lb-nav.p{right:16px}.lb-nav.n{left:16px}
+.lb-dots{display:flex;justify-content:center;gap:6px;padding:10px 0 calc(16px + env(safe-area-inset-bottom))}.lb-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.3)}.lb-dots i.on{background:#fff;width:20px;border-radius:9px}
+.story{border:2px solid #e5e7eb;color:#374151;background:#fff;font-weight:700;padding:11px 22px;border-radius:999px;display:inline-flex;align-items:center;gap:8px}.story:hover{border-color:#16625a;color:#16625a}
+@media (max-width:820px){.stage{position:relative;top:0}.case{grid-template-columns:1fr}.rel-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rel-g a:nth-child(3){display:none}.lb-nav{display:none}.story{width:100%;justify-content:center}}
 video{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}</style>
 </head>
 <body>
@@ -68,17 +86,19 @@ video{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}</sty
 <main class="wrap">
   <nav class="crumbs" aria-label="مسار التنقل"><a href="./">الرئيسية</a> / <a href="./#portfolio">الأعمال</a> / <span>شعار آب جول بي</span></nav>
   <article class="work">
-    <figure class="stage"><img id="main" src="assets/w-ab-jol-bi-0.webp" alt="شعار آب جول بي: شعار | براندنج" width="640" height="640" fetchpriority="high" decoding="async"/></figure>
+    <figure class="stage"><img id="main" src="assets/w-ab-jol-bi-0.webp" alt="شعار آب جول بي: شعار | براندنج" width="640" height="640" fetchpriority="high" decoding="async"/><span class="zoom-hint" aria-hidden="true">اضغط للتكبير</span></figure>
     <div class="info">
       <span class="tag">شعار | براندنج</span>
       <h1>شعار آب جول بي</h1>
       <p class="desc">تصميم شعار احترافي آب جول بي يجمع بين القوة والعصرية.</p>
       <div class="pal"><p>ألوان الهوية <span>اضغط على اللون لنسخه</span></p><div class="sws"><button type="button" class="sw" data-hex="#4C061E" title="نسخ #4C061E"><i style="background:#4C061E"></i>#4C061E</button><button type="button" class="sw" data-hex="#D27A21" title="نسخ #D27A21"><i style="background:#D27A21"></i>#D27A21</button><button type="button" class="sw" data-hex="#EDD0B4" title="نسخ #EDD0B4"><i style="background:#EDD0B4"></i>#EDD0B4</button><button type="button" class="sw" data-hex="#893D24" title="نسخ #893D24"><i style="background:#893D24"></i>#893D24</button></div></div>
       
-      <div class="ctas"><a class="cta" href="https://wa.me/966507440452?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B9%D9%85%D9%84%20%C2%AB%D8%B4%D8%B9%D8%A7%D8%B1%20%D8%A2%D8%A8%20%D8%AC%D9%88%D9%84%20%D8%A8%D9%8A%C2%BB%20%D9%81%D9%8A%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B5%D9%85%D9%85%20%D8%B4%D9%8A%20%D9%85%D8%B4%D8%A7%D8%A8%D9%87." target="_blank" rel="noopener">اطلب مشروعاً مماثلاً <span aria-hidden="true">←</span></a><button type="button" class="share" id="share">مشاركة العمل</button></div>
+      <div class="ctas"><a class="cta" href="https://wa.me/966507440452?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B9%D9%85%D9%84%20%C2%AB%D8%B4%D8%B9%D8%A7%D8%B1%20%D8%A2%D8%A8%20%D8%AC%D9%88%D9%84%20%D8%A8%D9%8A%C2%BB%20%D9%81%D9%8A%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%A3%D8%A8%D9%8A%20%D8%A3%D8%B5%D9%85%D9%85%20%D8%B4%D9%8A%20%D9%85%D8%B4%D8%A7%D8%A8%D9%87." target="_blank" rel="noopener">اطلب مشروعاً مماثلاً <span aria-hidden="true">←</span></a><button type="button" class="share" id="share">مشاركة العمل</button><a class="story" href="assets/story-ab-jol-bi.jpg" download="ستوري-شعار آب جول بي.jpg"><span aria-hidden="true">↓</span> صورة ستوري</a></div>
     </div>
   </article>
   
+  <section class="case" aria-label="قصة المشروع"><h2>قصة المشروع</h2><div><b><i>١</i>التحدي</b><p>متجر إلكتروني للجوالات والإكسسوارات يحتاج شعاراً قوياً وعصرياً يوضح نشاطه.</p></div><div><b><i>٢</i>الحل</b><p>صممت جوالاً مائلاً داخل مربع بزوايا ناعمة، وعلى شاشته حقيبة تسوق، مع لمعات صغيرة توحي بالجديد. الألوان عنابي وبرتقالي، وفيها حيوية وثقة.</p></div><div><b><i>٣</i>وش انسلّم</b><ul><li>4 تركيبات لونية</li><li>الاسم بالعربي والإنجليزي</li><li>أيقونة تنفع صورة حساب في السوشال</li></ul></div></section>
+  <section class="rel" aria-label="أعمال مشابهة"><h2>أعمال مشابهة</h2><div class="rel-g"><a href="work-eqaa.html"><img src="assets/w-eqaa-0.webp" alt="إيقاع كافيه" width="640" height="640" loading="lazy" decoding="async"/><span><b>إيقاع كافيه</b><small>كافيه | شعار</small></span></a><a href="work-mada.html"><img src="assets/w-mada-0.webp" alt="تجديد شعار مدى" width="640" height="640" loading="lazy" decoding="async"/><span><b>تجديد شعار مدى</b><small>تجديد هوية</small></span></a><a href="work-ofoq.html"><img src="assets/w-ofoq-0.webp" alt="شعار أفق" width="640" height="640" loading="lazy" decoding="async"/><span><b>شعار أفق</b><small>شعار</small></span></a></div></section>
   <nav class="pn" aria-label="أعمال أخرى">
     <a href="work-shafa.html" class="p"><small>العمل السابق</small><b>مطعم شفة</b></a>
     <a href="work-alrukn-alomani.html" class="n"><small>العمل التالي</small><b>عطور الركن العماني</b></a>
@@ -86,6 +106,7 @@ video{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}</sty
 </main>
 <footer class="foot"><a href="./">ahmed-ax.github.io/AHMED</a> · <a href="https://x.com/ax_9a9" rel="noopener">@ax_9a9</a></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="صور شعار آب جول بي"><div class="lb-top"><span id="lbc"></span><button type="button" id="lbx">إغلاق ✕</button></div><div class="lb-s" id="lbs"><figure><img src="assets/w-ab-jol-bi-0.webp" alt="شعار آب جول بي، صورة 1" loading="lazy" decoding="async"/></figure></div><div class="lb-dots" id="lbd"></div></div>
 <script>
 (()=>{const t=document.getElementById('toast');let h;const say=m=>{t.textContent=m;t.classList.add('on');clearTimeout(h);h=setTimeout(()=>t.classList.remove('on'),2200)};
 const main=document.getElementById('main');
@@ -94,6 +115,17 @@ document.querySelectorAll('.sw').forEach(b=>b.addEventListener('click',async()=>
 document.getElementById('share').addEventListener('click',async()=>{const url=location.href.split('#')[0],title=document.querySelector('h1').textContent;
 if(navigator.share){try{await navigator.share({title,text:title+' | أحمد القوشة، مصمم ومبدع بصري',url});return}catch(e){if(e.name==='AbortError')return}}
 try{await navigator.clipboard.writeText(url);say('انسخ الرابط، تقدر تلصقه الحين')}catch(e){prompt('انسخ الرابط:',url)}});
+const lb=document.getElementById('lb'),ls=document.getElementById('lbs'),lf=[...ls.children],dots=[...document.querySelectorAll('#lbd i')],lc=document.getElementById('lbc');let lo=false;
+const cur=()=>Math.round(Math.abs(ls.scrollLeft)/ls.clientWidth);
+const mark=()=>{const k=cur();dots.forEach((d,j)=>d.classList.toggle('on',j===k));lc.textContent=lf.length>1?(k+1)+' / '+lf.length:''};
+const goTo=(k,sm)=>{k=(k+lf.length)%lf.length;lf[k].scrollIntoView({behavior:sm?'smooth':'instant',inline:'center',block:'nearest'});setTimeout(mark,sm?350:0)};
+const lopen=()=>{const k=Math.max(0,lf.findIndex(f=>f.querySelector('img').getAttribute('src')===main.getAttribute('src')));lb.classList.add('on');document.documentElement.style.overflow='hidden';lo=true;history.pushState({lb:1},'');requestAnimationFrame(()=>goTo(k,false))};
+const lclose=b=>{if(!lo)return;lo=false;lb.classList.remove('on');document.documentElement.style.overflow='';lf.forEach(f=>f.querySelector('img').classList.remove('z'));if(!b&&history.state&&history.state.lb)history.back()};
+main.addEventListener('click',lopen);document.getElementById('lbx').addEventListener('click',()=>lclose());addEventListener('popstate',()=>lclose(true));
+ls.addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});
+ls.addEventListener('click',ev=>{const im=ev.target.closest('img');if(!im){lclose();return}const r=im.getBoundingClientRect();im.style.transformOrigin=((ev.clientX-r.left)/r.width*100)+'% '+((ev.clientY-r.top)/r.height*100)+'%';im.classList.toggle('z')});
+const P=document.getElementById('lbp'),Nn=document.getElementById('lbn');if(P){P.addEventListener('click',()=>goTo(cur()-1,true));Nn.addEventListener('click',()=>goTo(cur()+1,true))}
+addEventListener('keydown',ev=>{if(!lo)return;if(ev.key==='Escape')lclose();if(ev.key==='ArrowLeft')goTo(cur()+1,true);if(ev.key==='ArrowRight')goTo(cur()-1,true)});
 const r=document.getElementById('baR');if(r){const o=document.getElementById('baOld'),l=document.getElementById('baLine');const f=()=>{o.style.clipPath='inset(0 0 0 '+r.value+'%)';l.style.left=r.value+'%'};r.addEventListener('input',f);f()}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});})();
 </script>

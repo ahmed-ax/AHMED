@@ -1,6 +1,6 @@
 // يخلي الموقع يفتح حتى لو النت ضعيف أو مقطوع
-const V = 'ahmed-v4';
-const CORE = ['./', './assets/tw.css', './assets/icon-192.png', './assets/icon-512.png', './assets/manifest.webmanifest', './assets/logo.webp'];
+const V = 'ahmed-v5';
+const CORE = ['./', './assets/tw.css', './assets/icon-192.png', './assets/icon-512.png', './assets/manifest.webmanifest', './assets/logo.webp', './offline.html', './assets/logo-mark.webp'];
 const CDN = /(^|\.)(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
 
 self.addEventListener('install', e => {
@@ -17,7 +17,7 @@ self.addEventListener('fetch', e => {
   if (r.mode === 'navigate') {
     const key = u.origin + u.pathname;
     e.respondWith(fetch(r).then(res => { if (res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(key, cp)); } return res; })
-      .catch(async () => (await caches.match(key)) || caches.match('./')));
+      .catch(async () => (await caches.match(key)) || (u.pathname.endsWith('/') && await caches.match('./')) || (await caches.match('./offline.html'))));
     return;
   }
   if (u.origin !== location.origin && !CDN.test(u.hostname)) return;
