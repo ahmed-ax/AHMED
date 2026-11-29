@@ -319,6 +319,7 @@
     .v-share { margin-top: .6rem; display: inline-flex; align-items: center; gap: .45rem; font: 700 .85rem 'Cairo', sans-serif; color: #c2dedd; background: none; border: 0; padding: .35rem .2rem; cursor: pointer; }
     .v-share:hover { color: #fff; }
     .v-links { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+    @media (max-width: 767px) { .ct-btns { gap: .75rem; } .ct-btns > a { width: 100%; max-width: 330px; justify-content: center; padding: 1rem 1.5rem; font-size: 1.1rem; } .ct-btns > a i { font-size: 1.5rem; } }
     @media (max-width: 767px) { #navbar a.group > span.text-xl { font-size: 1.02rem; white-space: nowrap; } }
     .m-share { margin-top: 1rem; display: inline-flex; align-items: center; gap: .5rem; font: 700 1rem 'Cairo', sans-serif; color: #6b7280; background: none; border: 0; padding: 0; cursor: pointer; }
     .m-share:hover { color: #16625a; }
@@ -2007,7 +2008,7 @@
       </form>
       <p class="rq-or" data-aos="fade-up">أو تواصل معي مباشرة</p>
 
-      <div class="flex flex-wrap justify-center gap-6" data-aos="zoom-in">
+      <div class="ct-btns flex flex-wrap justify-center gap-6" data-aos="zoom-in">
         <a href="https://wa.me/966507440452" target="_blank" class="bg-white text-olive px-10 py-5 rounded-2xl font-bold text-xl shadow-2xl hover:scale-105 transition-transform flex items-center gap-4 group animate-continuous-pulse">
           <i class="fa-brands fa-whatsapp text-3xl group-hover:rotate-12 transition-transform"></i>
           تواصل عبر واتساب
@@ -2015,6 +2016,14 @@
         <a href="https://x.com/ax_9a9" target="_blank" class="bg-black/20 text-white border border-white/20 px-10 py-5 rounded-2xl font-bold text-xl hover:bg-black/30 transition-all flex items-center gap-4 group">
           <i class="fa-brands fa-x-twitter text-3xl group-hover:-rotate-12 transition-transform"></i>
           تابعني على X
+        </a>
+        <a href="https://www.instagram.com/ax_a1a5/" target="_blank" rel="noopener" class="bg-black/20 text-white border border-white/20 px-10 py-5 rounded-2xl font-bold text-xl hover:bg-black/30 transition-all flex items-center gap-4 group">
+          <i class="fa-brands fa-instagram text-3xl group-hover:rotate-12 transition-transform"></i>
+          تابعني على انستغرام
+        </a>
+        <a href="https://www.tiktok.com/@2..b9" target="_blank" rel="noopener" class="bg-black/20 text-white border border-white/20 px-10 py-5 rounded-2xl font-bold text-xl hover:bg-black/30 transition-all flex items-center gap-4 group">
+          <i class="fa-brands fa-tiktok text-3xl group-hover:-rotate-12 transition-transform"></i>
+          تابعني على تيك توك
         </a>
       </div>
     </div>
