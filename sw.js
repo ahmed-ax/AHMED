@@ -1,5 +1,5 @@
 // يخلي الموقع يفتح حتى لو النت ضعيف أو مقطوع
-const V = 'ahmed-v6';
+const V = 'ahmed-v7';
 const CORE = ['./', './assets/tw.css', './assets/icon-192.png', './assets/icon-512.png', './assets/manifest.webmanifest', './assets/logo.webp', './offline.html', './assets/logo-mark.webp'];
 const CDN = /(^|\.)(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
 
